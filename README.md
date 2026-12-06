@@ -47,10 +47,11 @@ Later, **yav** (who collaborated on `xkiss` and helped distribute it on NIFTY-Se
 ---
 
 ## Repository Contents / ファイル構成
-All files are preserved verbatim from the original `1993/12/15` distribution (character encoding of `xkiss-doc.euc` is EUC-JP):
+The original 1993/12/15 distribution files are preserved verbatim (with a UTF-8 converted copy of the documentation added for browser readability):
 
 * `xkiss.c` — Complete C source code (`xkiss 1.032`)
 * `xkiss-doc.euc` — Original Japanese documentation and changelog (EUC-JP)
+* `xkiss-doc.utf8.txt` — UTF-8 converted version of `xkiss-doc.euc` for modern browsers
 * `makefile.xkiss` — Standalone Makefile
 * `Imakefile` — Imakefile for `xmkmf`
 
