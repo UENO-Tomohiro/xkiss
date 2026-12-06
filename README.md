@@ -73,6 +73,9 @@ make -f makefile.xkiss
 
 *(Note: Because `xkiss.c` was written in 1993 for SunOS 4.1.2 / X11R5 / GCC 2.4.5, modern compilers may require minor adjustments such as `int main` return types or `-Wno-implicit-int` flags.)*
 
+* **Archive Handling (`.lzh`)**: `xkiss 1.032` only reads extracted files (`.cnf`, `.cel`, `.kcf`) from a directory and does not support passing `.lzh` archives directly as arguments. Later, a third-party derivative called **`xkiss++`** was created by another developer to add direct `.lzh` archive support.
+* **LHA書庫（`.lzh`）の扱いについて**: `xkiss 1.032` は事前に展開済みのディレクトリおよび `.cnf` 等のファイルのみを直接読み込む仕様であり、`.lzh` ファイルを引数に指定して直接起動する機能には対応していません。本バージョンの公開後、他の開発者によって `.lzh` ファイルの直接読み込み等に対応させた派生版 **`xkiss++`** が作られました。
+
 ---
 
 ## Distribution / 配布条件
