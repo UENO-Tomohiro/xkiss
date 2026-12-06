@@ -1,0 +1,37 @@
+#
+#	xkiss Makefile
+#
+
+X11DIR = /usr/X11R5
+
+# for OpenWindows
+#X11DIR = /usr/openwin
+
+# OPTIMIZE = 
+OPTIMIZE = -O
+# OPTIMIZE = -O2
+
+# Try these optimize options, if you are brave.
+#OPTIMIZE = -O -fdelayed-branch -finline-functions -fomit-frame-pointer -fstrength-reduce
+
+CFLAGS        = -I$(X11DIR)/include $(OPTIMIZE)
+LDFLAGS	      = -L$(X11DIR)/lib
+LDLIBS	      = -lX11
+CC	      = gcc
+LINKER	      = gcc
+
+PROGRAM	      = xkiss
+SRCS	      = xkiss.c
+OBJS	      = xkiss.o
+
+$(PROGRAM) : $(OBJS)
+	$(CC) -o $(PROGRAM) $(OBJS) \
+	    $(CFLAGS) $(LDFLAGS) $(LIBS) $(LDLIBS)
+
+#TOPDIR = $(X11DIR)
+TOPDIR = $(HOME)
+DESTDIR = $(TOPDIR)/bin
+
+install:
+	cp $(PROGRAM) $(DESTDIR)/xkiss
+	chmod +x $(DESTDIR)/xkiss
