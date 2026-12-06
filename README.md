@@ -76,6 +76,11 @@ make -f makefile.xkiss
 * **Archive Handling (`.lzh`)**: `xkiss 1.032` only reads extracted files (`.cnf`, `.cel`, `.kcf`) from a directory and does not support passing `.lzh` archives directly as arguments. Later, a third-party derivative called **`xkiss++`** was created by another developer to add direct `.lzh` archive support.
 * **LHA書庫（`.lzh`）の扱いについて**: `xkiss 1.032` は事前に展開済みのディレクトリおよび `.cnf` 等のファイルのみを直接読み込む仕様であり、`.lzh` ファイルを引数に指定して直接起動する機能には対応していません。本バージョンの公開後、他の開発者によって `.lzh` ファイルの直接読み込み等に対応させた派生版 **`xkiss++`** が作られました。
 
+## Related Projects / 関連プロジェクト
+* **[JINZO_KISS](https://github.com/UENO-Tomohiro/JINZO_KISS)** — A KISekae Set system (KISS) viewer for **Windows CE** (MIPS / SH3, `KISS GS2.24` compatible) created by the same author in the late 1990s.  
+  同一作者によって1990年代後半に制作された、**Windows CE**（MIPS / SH3、`KISS GS2.24` 対応）向けの着せ替えセットシステム（KISS）ビューアです。
+
+
 ---
 
 ## Distribution / 配布条件
